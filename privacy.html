@@ -27,7 +27,7 @@
     <div class="updated">Last updated: 2 December 2026</div>
 
     <h2>Summary</h2>
-    <p>Games against the computer, puzzles, lessons and Pass &amp; Play run on your device. The app connects to our servers for online play, and from version 2.2 it can send optional usage statistics through Google Analytics for Firebase, which you can switch off. Checkers shows <strong>no ads</strong> and does not use the Advertising Identifier (IDFA). If you come here from a Checkers ad in ChatGPT, you can choose whether to help us measure what happens after that click. We never sell data.</p>
+    <p>Games against the computer, puzzles, lessons and Pass &amp; Play run on your device. The app connects to our servers for online play, and from version 2.2 it can send optional usage statistics through Google Analytics for Firebase, which you can switch off. Checkers shows <strong>no ads</strong> and does not use the Advertising Identifier (IDFA). Versions through 4.3 do not use ChatGPT ad measurement or request Apple's tracking permission. We never sell data.</p>
 
     <h2>Stored on your device</h2>
     <p>Your profile name, avatar, country, settings, game history, rating against the computer, statistics, and puzzle and lesson progress are stored on your device. They are removed when you delete the app.</p>
@@ -59,11 +59,12 @@
     <p>Google derives an approximate country or city from the IP address used to connect; Checkers does not request GPS or precise location. Usage statistics also include bucketed technical timings, such as loading Coach plans and analysing games or producing move explanations. Firebase may collect limited installation-service diagnostic data. These do not include your moves, chat or typed text.</p>
 
     <h2 id="ad-measurement">Optional ChatGPT ad measurement</h2>
-    <p>When a Checkers ad in ChatGPT takes you to our website, its web address can include an OpenAI click reference. You can go straight to the App Store. This option carries Apple's campaign tag so Apple can report aggregate results. The link to the store does not carry the click reference.</p>
-    <p>If you select <strong>Allow and prepare my link</strong>, the browser sends the click reference to our server. We return a single-use link that expires in 24 hours and keep it in this browser tab so you can return after installation. You can cancel an unused link on the same page.</p>
-    <p>In versions of Checkers that offer ad measurement, opening that link lets you choose whether to connect the ad click to your activity. Checkers also asks for Apple's tracking permission. If you give both permissions, Checkers sends our server an Apple-signed record of when you first got the app. It adds a random pairing token to new StoreKit purchases during the measurement period so our server can verify which purchases came from this app. We can then tell OpenAI that you opened Checkers through this link and whether you made a verified purchase. Each event includes the original click reference, the time, a random event ID and an indication that it came from a mobile app. For eligible US dollar purchases we can include the amount and currency. OpenAI does not receive your name, email address, device identifier or Apple transaction number.</p>
-
-    <p>We keep pairing and measurement records for up to 14 days after you allow measurement on this website. If you start a free trial, this window can include the first charge when it ends. To stop future sharing, open Privacy in Checkers Settings or turn off tracking for Checkers in iOS Settings. The app stops using the purchase token when it learns of your choice. Our server stops sending reports when it receives that update. If you change the iOS setting while Checkers is closed or offline, open the app when you next have a connection. OpenAI may already have received earlier events.</p>
+    <p>Enrollment is currently closed. The feature is planned for Checkers 4.3.1 (build 55). If enrollment opens, you can download and play Checkers without joining.</p>
+    <p>When a Checkers ad in ChatGPT opens our website, the address can include an OpenAI click reference. You can go straight to the App Store. The store link carries Apple's campaign tag for aggregate reporting and leaves out the click reference.</p>
+    <p>If you choose <strong>Allow and prepare my link</strong>, the website sends the click reference to our server. Your browser tab holds a single-use link that expires in 24 hours. You can cancel an unused link on the same page.</p>
+    <p>Opening the link after you install Checkers lets you choose whether to connect this app opening and eligible purchases to the ad click. You must also grant Apple's tracking permission. If you agree to both, Checkers sends our server an Apple-signed record of when you first got the app. It adds a random token to new StoreKit purchases while measurement is on, so our server can verify which purchases belong to this enrollment. This choice is separate from Firebase usage statistics.</p>
+    <p>We can then tell OpenAI that you opened Checkers through the link and whether you made a verified purchase. Each report includes the original click reference, the event time, a random event ID and an indication that it came from a mobile app. For eligible US dollar purchases, we can include the amount and currency. Your name, email address, device ID, signed Apple records and Apple transaction numbers stay out of these reports.</p>
+    <p>We keep pairing and measurement records for up to 14 days from your choice on the website. If a free trial ends during that period, we can report the first charge after the trial. You can turn measurement off in Checkers Settings under Privacy or turn off tracking for Checkers in iOS Settings. The app stops adding the purchase token when it learns of your choice. The server stops sending reports when it receives your withdrawal. If you change the iOS setting while Checkers is closed or offline, open the app when you next have a connection. OpenAI may already have received earlier reports.</p>
 
     <h2>Purchases</h2>
     <p>The Checkers Coach subscription and the take-back and hint packs are sold by Apple through the App Store. Apple processes the payment under its own privacy policy; we never see or receive your payment details.</p>
@@ -75,12 +76,12 @@
       <li><strong>Supabase</strong> &mdash; authentication and database (Ireland).</li>
       <li><strong>Oracle Cloud Infrastructure</strong> &mdash; game server (Frankfurt, Germany).</li>
       <li><strong>Google</strong> &mdash; Firebase / Google Analytics, for optional usage statistics only.</li>
-      <li><strong>OpenAI</strong> receives activity you choose to share for ChatGPT ad measurement.</li>
+      <li><strong>OpenAI</strong> can receive the activity described above if enrollment opens and you choose to participate.</li>
       <li><strong>Apple</strong> &mdash; purchases (StoreKit) and Sign in with Apple.</li>
     </ul>
 
     <h2>Children</h2>
-    <p>Checkers is suitable for all ages and shows no ads. ChatGPT ad measurement is unavailable when Apple restricts tracking permission, including for child accounts. Usage statistics use a pseudonymous per-install identifier.</p>
+    <p>Checkers is suitable for all ages and shows no ads. If Apple restricts tracking permission, including for child accounts, ChatGPT ad measurement is unavailable. Usage statistics use a pseudonymous per-install identifier.</p>
 
     <h2>Contact</h2>
     <p>Questions about this policy or a deletion request: <a href="mailto:dakopan1@gmail.com">dakopan1@gmail.com</a></p>
